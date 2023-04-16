@@ -9,3 +9,4 @@ Work to do:
 Whoops-List:
 
 1. Caching has only been implemented on sync Get calls in Client, move caching to Internal `InternalGetAsync<>`
+2. Rename project `Integration.EskomSePush` to `Integration.EskomSePush.Client`
